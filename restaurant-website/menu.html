@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant | Menu</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <a href="index.html" class="logo-link">
+          <img src="images/logo.svg" alt="Green Garden Restaurant" class="site-logo" />
+        </a>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="order.html">Order</a>
+        <a href="order.html" class="cart-link">Cart <span id="cart-count" class="cart-count"></span></a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="menu-top">
+      <div class="container">
+        <div class="menu-header">
+          <h2>Our Menu</h2>
+          <button class="btn btn-secondary" id="print-menu">Print Menu</button>
+        </div>
+        <p>Browse our selection of starters, main courses, drinks, and desserts. Tap any item to start an order.</p>
+      </div>
+    </section>
+
+    <section class="menu-section">
+      <div class="container">
+        <h3>Tiffin</h3>
+        <div class="menu-grid">
+          <div class="food-card">
+            <img src="images/food-images/spring-rolls.svg" alt="Idly (2)" />
+            <h3>Idly (2)</h3>
+            <p>₹25</p>
+            <a class="btn order-button" href="order.html" data-food="Idly (2)" data-price="₹25">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/spring-rolls.svg" alt="Chapathi (2)" />
+            <h3>Chapathi (2)</h3>
+            <p>₹60</p>
+            <a class="btn order-button" href="order.html" data-food="Chapathi (2)" data-price="₹60">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/spring-rolls.svg" alt="Dosa (plain)" />
+            <h3>Dosa (plain)</h3>
+            <p>₹50</p>
+            <a class="btn order-button" href="order.html" data-food="Dosa (plain)" data-price="₹50">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/spring-rolls.svg" alt="Ghee Dosa" />
+            <h3>Ghee Dosa</h3>
+            <p>₹60</p>
+            <a class="btn order-button" href="order.html" data-food="Ghee Dosa" data-price="₹60">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/spring-rolls.svg" alt="Masala Dosa" />
+            <h3>Masala Dosa</h3>
+            <p>₹80</p>
+            <a class="btn order-button" href="order.html" data-food="Masala Dosa" data-price="₹80">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/spring-rolls.svg" alt="Rava Dosa" />
+            <h3>Rava Dosa</h3>
+            <p>₹80</p>
+            <a class="btn order-button" href="order.html" data-food="Rava Dosa" data-price="₹80">Order</a>
+          </div>
+        </div>
+
+        <h3>Parotta</h3>
+        <div class="menu-grid">
+          <div class="food-card">
+            <img src="images/food-images/burger.svg" alt="Egg Parotta" />
+            <h3>Egg Parotta</h3>
+            <p>₹120</p>
+            <a class="btn order-button" href="order.html" data-food="Egg Parotta" data-price="₹120">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/burger.svg" alt="Chicken Parotta" />
+            <h3>Chicken Parotta</h3>
+            <p>₹160</p>
+            <a class="btn order-button" href="order.html" data-food="Chicken Parotta" data-price="₹160">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/burger.svg" alt="Mutton Parotta" />
+            <h3>Mutton Parotta</h3>
+            <p>₹220</p>
+            <a class="btn order-button" href="order.html" data-food="Mutton Parotta" data-price="₹220">Order</a>
+          </div>
+        </div>
+
+        <h3>Non Veg Special Dosa</h3>
+        <div class="menu-grid">
+          <div class="food-card">
+            <img src="images/food-images/garlic-bread.svg" alt="Egg Dosa" />
+            <h3>Egg Dosa</h3>
+            <p>₹50</p>
+            <a class="btn order-button" href="order.html" data-food="Egg Dosa" data-price="₹50">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/garlic-bread.svg" alt="Chicken Kari Dosa" />
+            <h3>Chicken Kari Dosa</h3>
+            <p>₹150</p>
+            <a class="btn order-button" href="order.html" data-food="Chicken Kari Dosa" data-price="₹150">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/garlic-bread.svg" alt="Mutton Kari Dosa" />
+            <h3>Mutton Kari Dosa</h3>
+            <p>₹200</p>
+            <a class="btn order-button" href="order.html" data-food="Mutton Kari Dosa" data-price="₹200">Order</a>
+          </div>
+        </div>
+
+        <h3>Diet Special</h3>
+        <div class="menu-grid">
+          <div class="food-card">
+            <img src="images/food-images/pasta.svg" alt="Mudakathan Dosa" />
+            <h3>Mudakathan Dosa</h3>
+            <p>₹60</p>
+            <a class="btn order-button" href="order.html" data-food="Mudakathan Dosa" data-price="₹60">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/pasta.svg" alt="Poondi Nallennai Dosa" />
+            <h3>Poondi Nallennai Dosa</h3>
+            <p>₹90</p>
+            <a class="btn order-button" href="order.html" data-food="Poondi Nallennai Dosa" data-price="₹90">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/pasta.svg" alt="Ragi Dosa" />
+            <h3>Ragi Dosa</h3>
+            <p>₹80</p>
+            <a class="btn order-button" href="order.html" data-food="Ragi Dosa" data-price="₹80">Order</a>
+          </div>
+        </div>
+
+        <h3>Egg</h3>
+        <div class="menu-grid">
+          <div class="food-card">
+            <img src="images/food-images/egg.svg" alt="Omelette" />
+            <h3>Omelette</h3>
+            <p>₹35</p>
+            <a class="btn order-button" href="order.html" data-food="Omelette" data-price="₹35">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/egg.svg" alt="Double Omelette" />
+            <h3>Double Omelette</h3>
+            <p>₹60</p>
+            <a class="btn order-button" href="order.html" data-food="Double Omelette" data-price="₹60">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/egg.svg" alt="Chicken Omelette" />
+            <h3>Chicken Omelette</h3>
+            <p>₹70</p>
+            <a class="btn order-button" href="order.html" data-food="Chicken Omelette" data-price="₹70">Order</a>
+          </div>
+        </div>
+
+        <h3>Green Garden Special</h3>
+        <div class="menu-grid">
+          <div class="food-card">
+            <img src="images/food-images/burger.svg" alt="Live Crab" />
+            <h3>Live Crab</h3>
+            <p>Market Price</p>
+            <a class="btn order-button" href="order.html" data-food="Live Crab" data-price="Market Price">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/burger.svg" alt="Fresh Prawns" />
+            <h3>Fresh Prawns</h3>
+            <p>Market Price</p>
+            <a class="btn order-button" href="order.html" data-food="Fresh Prawns" data-price="Market Price">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/burger.svg" alt="Full Fish" />
+            <h3>Full Fish</h3>
+            <p>Market Price</p>
+            <a class="btn order-button" href="order.html" data-food="Full Fish" data-price="Market Price">Order</a>
+          </div>
+        </div>
+
+        <h3>Fried Rice & Noodles</h3>
+        <div class="menu-grid">
+          <div class="food-card">
+            <img src="images/food-images/pasta.svg" alt="Veg Fried Rice" />
+            <h3>Veg Fried Rice</h3>
+            <p>₹160</p>
+            <a class="btn order-button" href="order.html" data-food="Veg Fried Rice" data-price="₹160">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/pasta.svg" alt="Chicken Fried Rice" />
+            <h3>Chicken Fried Rice</h3>
+            <p>₹200</p>
+            <a class="btn order-button" href="order.html" data-food="Chicken Fried Rice" data-price="₹200">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/pasta.svg" alt="Hakka Noodles" />
+            <h3>Hakka Noodles</h3>
+            <p>₹180</p>
+            <a class="btn order-button" href="order.html" data-food="Hakka Noodles" data-price="₹180">Order</a>
+          </div>
+        </div>
+
+        <h3>Beverages</h3>
+        <div class="menu-grid">
+          <div class="food-card">
+            <img src="images/food-images/lemonade.svg" alt="Soft Drink" />
+            <h3>Soft Drink</h3>
+            <p>₹60</p>
+            <a class="btn order-button" href="order.html" data-food="Soft Drink" data-price="₹60">Order</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/lemonade.svg" alt="Lassi" />
+            <h3>Lassi</h3>
+            <p>₹80</p>
+            <a class="btn order-button" href="order.html" data-food="Lassi" data-price="₹80">Order</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h4>Green Garden Restaurant</h4>
+        <p>Kalavakkam, OMR-Kalavakkam, Thiruporur, Tamil Nadu 603110</p>
+        <p>📞 07358 362421</p>
+        <p>✉️ hello@greengardenrestaurant.example</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="index.html">Home</a> · <a href="menu.html">Menu</a> · <a href="order.html">Order</a> · <a href="contact.html">Contact</a></p>
+      </div>
+    </div>
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Green Garden Restaurant. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="toast" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

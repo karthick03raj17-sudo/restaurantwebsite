@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="220" viewBox="0 0 320 220" role="img" aria-label="Garlic Bread">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff7d6"/>
+      <stop offset="100%" stop-color="#f1e0c0"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="220" fill="url(#bg)" rx="18" />
+  <rect x="70" y="90" width="180" height="60" rx="18" fill="#d4a373" />
+  <circle cx="110" cy="120" r="8" fill="#fff" opacity="0.85" />
+  <circle cx="150" cy="110" r="7" fill="#fff" opacity="0.85" />
+  <circle cx="190" cy="125" r="6" fill="#fff" opacity="0.85" />
+  <text x="50%" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#9b5e33">Garlic Bread</text>
+</svg>

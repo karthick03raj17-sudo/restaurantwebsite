@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant | Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <a href="index.html" class="logo-link">
+          <img src="images/logo.jpg" alt="Green Garden Restaurant" class="site-logo" />
+        </a>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="order.html">Order</a>
+        <a href="order.html" class="cart-link">Cart <span id="cart-count" class="cart-count"></span></a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>Fresh flavors, happy moments</h2>
+          <p>Delicious food delivered to your doorstep. Explore our menu and order your favorites in just a few clicks.</p>
+          <a class="btn order-button" href="order.html" data-food="Fresh flavors, happy moments" data-price="">Order Now</a>
+        </div>
+        <div class="hero-image">
+          <img src="images/food-images/hero-food.svg" alt="Hero food" />
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-dishes">
+      <div class="container">
+        <h2>Featured Dishes</h2>
+        <div class="menu-grid">
+          <div class="food-card">
+            <img src="images/food-images/pizza.svg" alt="Pizza" />
+            <h3>Classic Margherita</h3>
+            <p>₹250</p>
+            <a class="btn order-button" href="order.html" data-food="Classic Margherita" data-price="₹250">Order Now</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/burger.svg" alt="Burger" />
+            <h3>Cheesy Burger</h3>
+            <p>₹180</p>
+            <a class="btn order-button" href="order.html" data-food="Cheesy Burger" data-price="₹180">Order Now</a>
+          </div>
+          <div class="food-card">
+            <img src="images/food-images/pasta.svg" alt="Pasta" />
+            <h3>Italian Pasta</h3>
+            <p>₹220</p>
+            <a class="btn order-button" href="order.html" data-food="Italian Pasta" data-price="₹220">Order Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="container">
+        <h2>About Green Garden Restaurant</h2>
+        <p>Green Garden, The Family Restaurant on OMR-Kalavakkam (Thiruporur) serves fresh, high quality food with fast delivery. Our chefs use only the best ingredients to bring you flavors you can trust.</p>
+        <p>From starters to desserts, we are here to make your meals memorable—right from the heart of Kalavakkam.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h4>Green Garden Restaurant</h4>
+        <p>Kalavakkam, OMR-Kalavakkam, Thiruporur, Tamil Nadu 603110</p>
+        <p>📞 07358 362421</p>
+        <p>✉️ hello@greengardenrestaurant.example</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="index.html">Home</a> · <a href="menu.html">Menu</a> · <a href="order.html">Order</a> · <a href="contact.html">Contact</a></p>
+      </div>
+    </div>
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Green Garden Restaurant. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="toast" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

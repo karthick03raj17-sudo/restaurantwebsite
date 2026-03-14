@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant | Order</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <a href="index.html" class="logo-link">
+          <img src="images/logo.svg" alt="Green Garden Restaurant" class="site-logo" />
+        </a>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="order.html" class="active">Order</a>
+        <a href="order.html" class="cart-link">Cart <span id="cart-count" class="cart-count"></span></a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="order-page">
+      <div class="container">
+        <h2>Place Your Order</h2>
+        <p>Fill out the form below to send your order request. We'll confirm the details shortly.</p>
+        <p class="order-note" style="display:none; font-weight:600; color: var(--color-primary); margin-top:0.25rem;"></p>
+
+        <div class="cart-summary"></div>
+
+        <form class="order-form">
+          <label for="name">Customer Name</label>
+          <input id="name" type="text" placeholder="Your name" required />
+
+          <label for="phone">Phone Number</label>
+          <input id="phone" type="tel" placeholder="e.g. 9876543210" required />
+
+          <label for="address">Address</label>
+          <textarea id="address" rows="3" placeholder="Delivery address" required></textarea>
+
+          <label for="food">Select Food</label>
+          <select id="food">
+            <option value="">-- Choose --</option>
+            <optgroup label="Tiffin">
+              <option value="Idly (2)" data-price="25">Idly (2) - ₹25</option>
+              <option value="Chapathi (2)" data-price="60">Chapathi (2) - ₹60</option>
+              <option value="Dosa (plain)" data-price="50">Dosa (plain) - ₹50</option>
+              <option value="Ghee Dosa" data-price="60">Ghee Dosa - ₹60</option>
+              <option value="Masala Dosa" data-price="80">Masala Dosa - ₹80</option>
+              <option value="Rava Dosa" data-price="80">Rava Dosa - ₹80</option>
+              <option value="Podi Dosa" data-price="60">Podi Dosa - ₹60</option>
+            </optgroup>
+            <optgroup label="Parotta">
+              <option value="Egg Parotta" data-price="120">Egg Parotta - ₹120</option>
+              <option value="Chicken Parotta" data-price="160">Chicken Parotta - ₹160</option>
+              <option value="Mutton Parotta" data-price="220">Mutton Parotta - ₹220</option>
+            </optgroup>
+            <optgroup label="Non Veg Special Dosa">
+              <option value="Egg Dosa" data-price="50">Egg Dosa - ₹50</option>
+              <option value="Chicken Kari Dosa" data-price="150">Chicken Kari Dosa - ₹150</option>
+              <option value="Mutton Kari Dosa" data-price="200">Mutton Kari Dosa - ₹200</option>
+            </optgroup>
+            <optgroup label="Diet Special">
+              <option value="Mudakathan Dosa" data-price="60">Mudakathan Dosa - ₹60</option>
+              <option value="Poondi Nallennai Dosa" data-price="90">Poondi Nallennai Dosa - ₹90</option>
+              <option value="Ragi Dosa" data-price="80">Ragi Dosa - ₹80</option>
+            </optgroup>
+            <optgroup label="Egg">
+              <option value="Omelette" data-price="35">Omelette - ₹35</option>
+              <option value="Double Omelette" data-price="60">Double Omelette - ₹60</option>
+              <option value="Chicken Omelette" data-price="70">Chicken Omelette - ₹70</option>
+              <option value="Half Boil" data-price="15">Half Boil - ₹15</option>
+              <option value="Full Boil" data-price="25">Full Boil - ₹25</option>
+            </optgroup>
+            <optgroup label="Green Garden Special">
+              <option value="Live Crab" data-price="market">Live Crab (Market Price)</option>
+              <option value="Fresh Prawns" data-price="market">Fresh Prawns (Market Price)</option>
+              <option value="Full Fish" data-price="market">Full Fish (Market Price)</option>
+            </optgroup>
+            <optgroup label="Soups">
+              <option value="Veg Clear Soup" data-price="70">Veg Clear Soup - ₹70</option>
+              <option value="Chicken Soup" data-price="90">Chicken Soup - ₹90</option>
+              <option value="Manchow Soup" data-price="120">Manchow Soup - ₹120</option>
+            </optgroup>
+            <optgroup label="Veg Starters">
+              <option value="Gobi 65" data-price="120">Gobi 65 - ₹120</option>
+              <option value="Paneer 65" data-price="140">Paneer 65 - ₹140</option>
+              <option value="Chilli Mushroom" data-price="150">Chilli Mushroom - ₹150</option>
+            </optgroup>
+            <optgroup label="Non Veg Starters">
+              <option value="Chicken 65" data-price="160">Chicken 65 - ₹160</option>
+              <option value="Chicken Lollipop" data-price="180">Chicken Lollipop - ₹180</option>
+              <option value="Chilli Chicken" data-price="200">Chilli Chicken - ₹200</option>
+            </optgroup>
+            <optgroup label="Biryani">
+              <option value="Veg Biryani" data-price="180">Veg Biryani - ₹180</option>
+              <option value="Chicken Biryani" data-price="200">Chicken Biryani - ₹200</option>
+              <option value="Mutton Biryani" data-price="260">Mutton Biryani - ₹260</option>
+            </optgroup>
+            <optgroup label="Rice & Noodles">
+              <option value="Veg Fried Rice" data-price="160">Veg Fried Rice - ₹160</option>
+              <option value="Chicken Fried Rice" data-price="200">Chicken Fried Rice - ₹200</option>
+              <option value="Hakka Noodles" data-price="180">Hakka Noodles - ₹180</option>
+            </optgroup>
+            <optgroup label="Beverages">
+              <option value="Soft Drink" data-price="60">Soft Drink - ₹60</option>
+              <option value="Lassi" data-price="80">Lassi - ₹80</option>
+              <option value="Lemonade" data-price="60">Lemonade - ₹60</option>
+            </optgroup>
+          </select>
+
+          <div class="market-price-field" style="display:none; margin-top:0.75rem;">
+            <label for="market-price">Enter price (₹)</label>
+            <input id="market-price" type="number" min="1" step="1" placeholder="e.g. 650" />
+            <small style="display:block; margin-top:0.35rem; color: #555;">Enter the market price for the selected item.</small>
+          </div>
+
+          <label for="quantity">Quantity</label>
+          <input id="quantity" type="number" min="1" value="1" required />
+
+          <label for="instructions">Special Instructions</label>
+          <textarea id="instructions" rows="3" placeholder="Any special requests"></textarea>
+
+          <button class="btn" type="submit">Place Order</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h4>Green Garden Restaurant</h4>
+        <p>Kalavakkam, OMR-Kalavakkam, Thiruporur, Tamil Nadu 603110</p>
+        <p>📞 07358 362421</p>
+        <p>✉️ hello@greengardenrestaurant.example</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="index.html">Home</a> · <a href="menu.html">Menu</a> · <a href="order.html">Order</a> · <a href="contact.html">Contact</a></p>
+      </div>
+    </div>
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Green Garden Restaurant. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="toast" aria-live="polite"></div>
+  <!-- EmailJS SDK (provides the global `emailjs` object) -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
